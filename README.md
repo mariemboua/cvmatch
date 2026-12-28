@@ -61,8 +61,7 @@ flutter run --release
 Sans câble, le téléphone et le PC doivent être sur le même Wi-Fi. Dans l'application, touchez la roue
 dentée et saisissez l'adresse du PC, par exemple `192.168.1.20:8000`.
 
-Pour se passer du PC, hébergez le serveur avec `render.yaml`, puis saisissez son adresse `https://...`
-de la même façon.
+Pour se passer du PC, hébergez le serveur avec `render.yaml`.
 
 ## Tests
 
